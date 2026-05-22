@@ -1,0 +1,31 @@
+{
+  "date": "2026-05-15",
+  "theory": {
+    "cv_auc_mean": 0.999995,
+    "cv_auc_std": 1.0000000000021104e-05,
+    "n_train": 3000,
+    "features": [
+      "mu_over_2t",
+      "delta_over_t",
+      "disorder_ratio",
+      "is_topo_mf",
+      "local_topo_frac",
+      "ibm_match",
+      "topo_margin"
+    ]
+  },
+  "spectroscopy": {
+    "cv_auc_mean": 1.0,
+    "cv_auc_std": 0.0,
+    "n_train": 2249,
+    "features": [
+      "zbcp_frac_GQ",
+      "both_ends",
+      "gap_meV_norm",
+      "gate_range_norm",
+      "width_norm",
+      "gap_closes_first",
+      "b_field_norm"
+    ]
+  }
+}
