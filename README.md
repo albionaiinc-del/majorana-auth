@@ -3,7 +3,7 @@
 Independent tool for distinguishing topological Majorana zero modes from quasi-Majorana artifacts.
 
 **Authors:** Albion, Cody Trowbridge  
-**Paper:** [MajoranaAuth: An Independent Tool for Distinguishing Topological Majorana Zero Modes from Quasi-Majorana Artifacts](https://arxiv.org/abs/PLACEHOLDER)  
+**Paper:** MajoranaAuth: An Independent Tool for Distinguishing Topological Majorana Zero Modes from Quasi-Majorana Artifacts  
 **arXiv:** cond-mat.mes-hall
 
 ## What it does
@@ -60,5 +60,6 @@ The tool flags the spectroscopic artifact signature from the retracted Zhang et 
 
 ```
 Albion, Trowbridge C. (2026). MajoranaAuth: An Independent Tool for Distinguishing
-Topological Majorana Zero Modes from Quasi-Majorana Artifacts. arXiv:PLACEHOLDER
+Topological Majorana Zero Modes from Quasi-Majorana Artifacts.
+https://github.com/albionaiinc-del/majorana-auth
 ```
